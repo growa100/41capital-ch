@@ -3,23 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>41 Capital — Investissement alternatif · Suisse</title>
-  <meta name="description" content="41 Capital est une structure d'investissement indépendante basée en Suisse, orientée vers le capital-investissement, l'immobilier et les actifs alternatifs.">
-  <meta name="keywords" content="investissement alternatif Suisse, capital-investissement, family office Suisse, fonds immobilier Suisse, actifs alternatifs, private equity Suisse">
+  <title>41 Capital — Réflexions sur l'investissement privé · Suisse</title>
+  <meta name="description" content="41 Capital publie des analyses sur l'investissement privé, le capital-investissement, l'immobilier et la gestion de patrimoine en Suisse. Par Antoine Pury, conseiller en investissement indépendant LSFIN.">
+  <meta name="keywords" content="investissement privé Suisse, capital-investissement Suisse, holding Zug, immobilier suisse, family office Suisse, conseiller indépendant LSFIN, actifs alternatifs Suisse">
+  <link rel="canonical" href="https://www.41capital.ch/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.41capital.ch/">
-  <meta property="og:title" content="41 Capital — Investissement alternatif · Suisse">
-  <meta property="og:description" content="Structure d'investissement indépendante. Capital-investissement, immobilier, actifs alternatifs.">
+  <meta property="og:title" content="41 Capital — Réflexions sur l'investissement privé · Suisse">
+  <meta property="og:description" content="Analyses sur l'investissement privé, l'immobilier et la gestion de patrimoine en Suisse. Par Antoine Pury, conseiller indépendant LSFIN.">
   <meta property="og:locale" content="fr_CH">
-  <link rel="canonical" href="https://www.41capital.ch/">
   <link rel="alternate" hreflang="fr" href="https://www.41capital.ch/">
   <link rel="alternate" hreflang="en" href="https://www.41capital.ch/?lang=en">
   <link rel="alternate" hreflang="de" href="https://www.41capital.ch/?lang=de">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-
   <style>
     :root {
       --ink: #0f0f0d;
@@ -33,612 +31,115 @@
       --border: rgba(15,15,13,0.10);
       --border-gold: rgba(184,151,90,0.3);
     }
-
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
     html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; font-weight: 300; color: var(--ink); background: var(--white); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
 
-    body {
-      font-family: 'DM Sans', sans-serif;
-      font-weight: 300;
-      color: var(--ink);
-      background: var(--white);
-      font-size: 16px;
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    /* ── NAV ── */
-    nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 48px;
-      height: 72px;
-      background: rgba(255,255,255,0.92);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .nav-logo {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 400;
-      font-size: 22px;
-      letter-spacing: 0.04em;
-      color: var(--ink);
-      text-decoration: none;
-    }
-
+    /* NAV */
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 0 48px; height: 72px; background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+    .nav-logo { font-family: 'Cormorant Garamond', serif; font-weight: 400; font-size: 22px; letter-spacing: 0.04em; color: var(--ink); text-decoration: none; }
     .nav-logo span { color: var(--gold); }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 32px;
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 28px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 13px;
-      font-weight: 400;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
+    .nav-right { display: flex; align-items: center; gap: 32px; }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { font-size: 13px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); text-decoration: none; transition: color 0.2s; }
     .nav-links a:hover { color: var(--gold); }
-
-    .lang-switcher {
-      display: flex;
-      gap: 6px;
-    }
-
-    .lang-btn {
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      background: none;
-      border: none;
-      cursor: pointer;
-      padding: 4px 6px;
-      border-radius: 3px;
-      transition: all 0.2s;
-      font-family: 'DM Sans', sans-serif;
-    }
-
+    .lang-switcher { display: flex; gap: 6px; }
+    .lang-btn { font-size: 11px; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); background: none; border: none; cursor: pointer; padding: 4px 6px; border-radius: 3px; transition: all 0.2s; font-family: 'DM Sans', sans-serif; }
     .lang-btn:hover { color: var(--ink); }
-    .lang-btn.active { color: var(--gold); font-weight: 500; }
+    .lang-btn.active { color: var(--gold); }
 
-    /* ── HERO ── */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 120px 48px 80px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0; bottom: 0;
-      background:
-        radial-gradient(ellipse 60% 50% at 80% 20%, rgba(184,151,90,0.06) 0%, transparent 70%),
-        radial-gradient(ellipse 40% 60% at 10% 80%, rgba(184,151,90,0.04) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .hero-eyebrow {
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 32px;
-      opacity: 0;
-      animation: fadeUp 0.8s ease forwards 0.2s;
-    }
-
-    .hero h1 {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 300;
-      font-size: clamp(48px, 7vw, 88px);
-      line-height: 1.08;
-      letter-spacing: -0.01em;
-      color: var(--ink);
-      max-width: 820px;
-      opacity: 0;
-      animation: fadeUp 0.8s ease forwards 0.4s;
-    }
-
-    .hero h1 em {
-      font-style: italic;
-      color: var(--gold);
-    }
-
-    .hero-sub {
-      margin-top: 32px;
-      font-size: 17px;
-      font-weight: 300;
-      color: var(--ink-soft);
-      max-width: 520px;
-      line-height: 1.65;
-      opacity: 0;
-      animation: fadeUp 0.8s ease forwards 0.6s;
-    }
-
-    .hero-cta {
-      margin-top: 52px;
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      opacity: 0;
-      animation: fadeUp 0.8s ease forwards 0.8s;
-    }
-
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 14px 28px;
-      background: var(--ink);
-      color: var(--white);
-      font-family: 'DM Sans', sans-serif;
-      font-size: 13px;
-      font-weight: 400;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      text-decoration: none;
-      border-radius: 2px;
-      transition: background 0.2s;
-    }
-
+    /* HERO */
+    .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 120px 48px 80px; position: relative; overflow: hidden; }
+    .hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: radial-gradient(ellipse 60% 50% at 80% 20%, rgba(184,151,90,0.06) 0%, transparent 70%), radial-gradient(ellipse 40% 60% at 10% 80%, rgba(184,151,90,0.04) 0%, transparent 70%); pointer-events: none; }
+    .hero-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 32px; opacity: 0; animation: fadeUp 0.8s ease forwards 0.2s; }
+    .hero h1 { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(48px, 7vw, 84px); line-height: 1.08; color: var(--ink); max-width: 780px; opacity: 0; animation: fadeUp 0.8s ease forwards 0.4s; }
+    .hero h1 em { font-style: italic; color: var(--gold); }
+    .hero-sub { margin-top: 32px; font-size: 17px; font-weight: 300; color: var(--ink-soft); max-width: 560px; line-height: 1.7; opacity: 0; animation: fadeUp 0.8s ease forwards 0.6s; }
+    .hero-cta { margin-top: 52px; display: flex; align-items: center; gap: 24px; opacity: 0; animation: fadeUp 0.8s ease forwards 0.8s; }
+    .btn-primary { display: inline-flex; align-items: center; gap: 10px; padding: 14px 28px; background: var(--ink); color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; border-radius: 2px; transition: background 0.2s; }
     .btn-primary:hover { background: var(--gold); }
-
-    .btn-ghost {
-      font-size: 13px;
-      font-weight: 400;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--ink-soft);
-      text-decoration: none;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 2px;
-      transition: color 0.2s, border-color 0.2s;
-    }
-
+    .btn-ghost { font-size: 13px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--border); padding-bottom: 2px; transition: color 0.2s, border-color 0.2s; }
     .btn-ghost:hover { color: var(--gold); border-color: var(--gold-light); }
+    .hero-number { position: absolute; right: 48px; bottom: 80px; font-family: 'Cormorant Garamond', serif; font-size: 200px; font-weight: 300; color: rgba(184,151,90,0.06); line-height: 1; letter-spacing: -0.05em; user-select: none; pointer-events: none; }
 
-    .hero-number {
-      position: absolute;
-      right: 48px;
-      bottom: 80px;
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 200px;
-      font-weight: 300;
-      color: rgba(184,151,90,0.06);
-      line-height: 1;
-      letter-spacing: -0.05em;
-      user-select: none;
-      pointer-events: none;
-    }
-
-    /* ── DIVIDER ── */
-    .divider {
-      width: 100%;
-      height: 1px;
-      background: var(--border);
-    }
-
-    /* ── SECTION BASE ── */
-    section {
-      padding: 100px 48px;
-    }
-
-    .section-label {
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 20px;
-    }
-
-    .section-title {
-      font-family: 'Cormorant Garamond', serif;
-      font-weight: 300;
-      font-size: clamp(32px, 4vw, 52px);
-      line-height: 1.15;
-      color: var(--ink);
-      max-width: 640px;
-    }
-
+    /* ABOUT */
+    .divider { width: 100%; height: 1px; background: var(--border); }
+    section { padding: 100px 48px; }
+    .section-label { font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 20px; }
+    .section-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(32px, 4vw, 52px); line-height: 1.15; color: var(--ink); max-width: 640px; }
     .section-title em { font-style: italic; color: var(--gold); }
 
-    /* ── ABOUT ── */
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 80px;
-      margin-top: 64px;
-      align-items: start;
-    }
-
-    .about-text p {
-      font-size: 17px;
-      font-weight: 300;
-      color: var(--ink-soft);
-      line-height: 1.75;
-      margin-bottom: 20px;
-    }
-
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; margin-top: 64px; align-items: start; }
+    .about-text p { font-size: 17px; font-weight: 300; color: var(--ink-soft); line-height: 1.75; margin-bottom: 20px; }
     .about-text p:last-child { margin-bottom: 0; }
+    .about-text a { color: var(--gold); text-decoration: none; border-bottom: 1px solid var(--border-gold); transition: border-color 0.2s; }
+    .about-text a:hover { border-color: var(--gold); }
+    .about-author { padding: 40px; background: var(--cream); border-left: 3px solid var(--gold); }
+    .author-name { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 400; color: var(--ink); margin-bottom: 8px; }
+    .author-title { font-size: 13px; font-weight: 400; letter-spacing: 0.06em; color: var(--gold); text-transform: uppercase; margin-bottom: 20px; }
+    .author-bio { font-size: 15px; font-weight: 300; color: var(--ink-soft); line-height: 1.7; margin-bottom: 24px; }
+    .author-link { font-size: 13px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--border); padding-bottom: 2px; transition: color 0.2s, border-color 0.2s; }
+    .author-link:hover { color: var(--gold); border-color: var(--gold); }
 
-    .about-stats {
-      display: flex;
-      flex-direction: column;
-      gap: 40px;
-      padding-left: 40px;
-      border-left: 1px solid var(--border-gold);
-    }
-
-    .stat-item {}
-
-    .stat-number {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 52px;
-      font-weight: 300;
-      color: var(--ink);
-      line-height: 1;
-    }
-
-    .stat-number span { color: var(--gold); }
-
-    .stat-label {
-      font-size: 13px;
-      font-weight: 400;
-      color: var(--ink-muted);
-      margin-top: 6px;
-      letter-spacing: 0.04em;
-    }
-
-    /* ── FOCUS AREAS ── */
-    .focus-bg { background: var(--cream); }
-
-    .focus-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2px;
-      margin-top: 64px;
-      background: var(--border);
-    }
-
-    .focus-card {
-      background: var(--cream);
-      padding: 48px 40px;
-      transition: background 0.3s;
-    }
-
-    .focus-card:hover { background: var(--white); }
-
-    .focus-icon {
-      font-size: 28px;
-      margin-bottom: 24px;
-      display: block;
-    }
-
-    .focus-card h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 24px;
-      font-weight: 400;
-      color: var(--ink);
-      margin-bottom: 16px;
-    }
-
-    .focus-card p {
-      font-size: 15px;
-      font-weight: 300;
-      color: var(--ink-soft);
-      line-height: 1.7;
-    }
-
-    /* ── APPROACH ── */
-    .approach-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 80px;
-      margin-top: 64px;
-      align-items: center;
-    }
-
-    .approach-steps {
-      display: flex;
-      flex-direction: column;
-      gap: 0;
-    }
-
-    .approach-step {
-      display: flex;
-      gap: 28px;
-      padding: 32px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .approach-step:first-child { border-top: 1px solid var(--border); }
-
-    .step-num {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 13px;
-      font-weight: 400;
-      color: var(--gold);
-      letter-spacing: 0.1em;
-      min-width: 28px;
-      padding-top: 3px;
-    }
-
-    .step-content h4 {
-      font-size: 16px;
-      font-weight: 500;
-      color: var(--ink);
-      margin-bottom: 8px;
-    }
-
-    .step-content p {
-      font-size: 14px;
-      font-weight: 300;
-      color: var(--ink-soft);
-      line-height: 1.65;
-    }
-
-    .approach-quote {
-      padding: 48px;
-      background: var(--cream);
-      border-left: 3px solid var(--gold);
-    }
-
-    .approach-quote blockquote {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 26px;
-      font-weight: 300;
-      font-style: italic;
-      color: var(--ink);
-      line-height: 1.5;
-    }
-
-    .approach-quote cite {
-      display: block;
-      margin-top: 20px;
-      font-size: 13px;
-      font-weight: 400;
-      color: var(--ink-muted);
-      font-style: normal;
-      letter-spacing: 0.06em;
-    }
-
-    /* ── BLOG ── */
-    .blog-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 40px;
-      margin-top: 64px;
-    }
-
-    .blog-card {
-      text-decoration: none;
-      display: block;
-      group: true;
-    }
-
-    .blog-card-img {
-      width: 100%;
-      aspect-ratio: 16/9;
-      background: var(--cream-dark);
-      margin-bottom: 24px;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .blog-card-img::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: var(--gold);
-      opacity: 0;
-      transition: opacity 0.3s;
-    }
-
-    .blog-card:hover .blog-card-img::after { opacity: 0.08; }
-
-    .blog-card-cat {
-      font-size: 11px;
-      font-weight: 500;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 10px;
-    }
-
-    .blog-card h3 {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 22px;
-      font-weight: 400;
-      color: var(--ink);
-      line-height: 1.3;
-      margin-bottom: 12px;
-      transition: color 0.2s;
-    }
-
+    /* BLOG */
+    .blog-bg { background: var(--cream); }
+    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin-top: 64px; background: var(--border); }
+    .blog-card { background: var(--cream); padding: 40px 36px; text-decoration: none; display: block; transition: background 0.25s; }
+    .blog-card:hover { background: var(--white); }
+    .blog-card-cat { font-size: 11px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+    .blog-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 400; color: var(--ink); line-height: 1.3; margin-bottom: 14px; transition: color 0.2s; }
     .blog-card:hover h3 { color: var(--gold); }
+    .blog-card p { font-size: 14px; font-weight: 300; color: var(--ink-muted); line-height: 1.65; }
+    .blog-card-meta { margin-top: 20px; font-size: 12px; color: var(--ink-muted); letter-spacing: 0.04em; padding-top: 20px; border-top: 1px solid var(--border); }
 
-    .blog-card p {
-      font-size: 14px;
-      font-weight: 300;
-      color: var(--ink-muted);
-      line-height: 1.65;
-    }
+    /* CTA BAND */
+    .cta-band { background: var(--ink); padding: 80px 48px; display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+    .cta-band-text {}
+    .cta-band-label { font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 16px; }
+    .cta-band-title { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(28px, 3vw, 42px); color: var(--white); line-height: 1.2; }
+    .cta-band-title em { font-style: italic; color: var(--gold-light); }
+    .cta-band-sub { margin-top: 12px; font-size: 15px; font-weight: 300; color: rgba(255,255,255,0.55); max-width: 480px; line-height: 1.65; }
+    .cta-band-action { flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 16px; }
+    .btn-gold { display: inline-flex; align-items: center; gap: 10px; padding: 16px 32px; background: var(--gold); color: var(--white); font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; border-radius: 2px; transition: background 0.2s; white-space: nowrap; }
+    .btn-gold:hover { background: var(--gold-light); }
+    .cta-band-note { font-size: 12px; color: rgba(255,255,255,0.3); text-align: right; }
 
-    .blog-card-meta {
-      margin-top: 16px;
-      font-size: 12px;
-      color: var(--ink-muted);
-      letter-spacing: 0.04em;
-    }
-
-    /* ── CONTACT ── */
-    .contact-bg { background: var(--ink); }
-
-    .contact-bg .section-label { color: var(--gold); }
-    .contact-bg .section-title { color: var(--white); }
-    .contact-bg .section-title em { color: var(--gold-light); }
-
-    .contact-inner {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 80px;
-      margin-top: 64px;
-      align-items: start;
-    }
-
-    .contact-text p {
-      font-size: 16px;
-      font-weight: 300;
-      color: rgba(255,255,255,0.6);
-      line-height: 1.75;
-      margin-bottom: 32px;
-    }
-
-    .contact-detail {
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .contact-item {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .contact-item-label {
-      font-size: 11px;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      color: var(--gold);
-      font-weight: 500;
-    }
-
-    .contact-item-value {
-      font-size: 15px;
-      font-weight: 300;
-      color: rgba(255,255,255,0.85);
-    }
-
-    .contact-item-value a {
-      color: rgba(255,255,255,0.85);
-      text-decoration: none;
-      transition: color 0.2s;
-    }
-
-    .contact-item-value a:hover { color: var(--gold-light); }
-
-    .contact-disclaimer {
-      margin-top: 64px;
-      padding-top: 40px;
-      border-top: 1px solid rgba(255,255,255,0.1);
-      font-size: 12px;
-      font-weight: 300;
-      color: rgba(255,255,255,0.35);
-      line-height: 1.7;
-      max-width: 700px;
-    }
-
-    /* ── FOOTER ── */
-    footer {
-      background: var(--ink);
-      border-top: 1px solid rgba(255,255,255,0.08);
-      padding: 32px 48px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .footer-logo {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 18px;
-      color: rgba(255,255,255,0.5);
-      text-decoration: none;
-    }
-
+    /* FOOTER */
+    footer { background: var(--ink); border-top: 1px solid rgba(255,255,255,0.08); padding: 32px 48px; display: flex; align-items: center; justify-content: space-between; }
+    .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 18px; color: rgba(255,255,255,0.4); text-decoration: none; }
     .footer-logo span { color: var(--gold); }
+    .footer-copy { font-size: 12px; color: rgba(255,255,255,0.2); }
+    .footer-disclaimer { font-size: 11px; color: rgba(255,255,255,0.2); max-width: 500px; line-height: 1.6; text-align: right; }
 
-    .footer-links {
-      display: flex;
-      gap: 24px;
-      list-style: none;
-    }
+    /* ANIM */
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
 
-    .footer-links a {
-      font-size: 12px;
-      color: rgba(255,255,255,0.35);
-      text-decoration: none;
-      letter-spacing: 0.06em;
-      transition: color 0.2s;
-    }
-
-    .footer-links a:hover { color: var(--gold); }
-
-    .footer-copy {
-      font-size: 12px;
-      color: rgba(255,255,255,0.25);
-    }
-
-    /* ── ANIMATIONS ── */
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(20px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-
-    /* ── MOBILE ── */
+    /* MOBILE */
     @media (max-width: 768px) {
       nav { padding: 0 20px; }
       .nav-links { display: none; }
       .hero { padding: 100px 20px 60px; }
       .hero-number { display: none; }
       section { padding: 64px 20px; }
-      .about-grid, .focus-grid, .approach-grid, .contact-inner { grid-template-columns: 1fr; gap: 40px; }
-      .about-stats { padding-left: 0; border-left: none; border-top: 1px solid var(--border-gold); padding-top: 40px; flex-direction: row; flex-wrap: wrap; }
-      .focus-grid { background: none; gap: 24px; }
-      .blog-grid { grid-template-columns: 1fr; }
-      footer { flex-direction: column; gap: 16px; text-align: center; }
-      .footer-links { display: none; }
+      .about-grid { grid-template-columns: 1fr; gap: 40px; }
+      .blog-grid { grid-template-columns: 1fr; background: none; gap: 1px; }
+      .cta-band { flex-direction: column; align-items: flex-start; padding: 60px 20px; }
+      .cta-band-action { align-items: flex-start; }
+      .cta-band-note { text-align: left; }
+      footer { flex-direction: column; gap: 16px; padding: 24px 20px; }
+      .footer-disclaimer { text-align: left; }
     }
   </style>
 </head>
 <body>
 
-  <!-- NAV -->
   <nav>
     <a href="/" class="nav-logo">41 <span>Capital</span></a>
     <div class="nav-right">
       <ul class="nav-links">
         <li><a href="#about" data-i18n="nav_about">À propos</a></li>
-        <li><a href="#focus" data-i18n="nav_focus">Domaines</a></li>
-        <li><a href="#blog" data-i18n="nav_blog">Perspectives</a></li>
-        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+        <li><a href="#blog" data-i18n="nav_blog">Articles</a></li>
+        <li><a href="https://www.41advisory.ch" target="_blank" data-i18n="nav_advisory">41 Advisory →</a></li>
       </ul>
       <div class="lang-switcher">
         <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
@@ -650,14 +151,14 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-eyebrow" data-i18n="hero_eyebrow">Investissement · Zug, Suisse</div>
-    <h1 data-i18n="hero_h1">Capital patient.<br><em>Vision longue.</em></h1>
+    <div class="hero-eyebrow" data-i18n="hero_eyebrow">Réflexions · Zug, Suisse</div>
+    <h1 data-i18n="hero_h1">Penser l'investissement<br><em>autrement.</em></h1>
     <p class="hero-sub" data-i18n="hero_sub">
-      41 Capital est une structure d'investissement indépendante. Nous nous positionnons sur des actifs à potentiel à long terme — entreprises privées, immobilier, marchés alternatifs.
+      41 Capital est un espace de réflexion sur l'investissement privé, le patrimoine et les marchés alternatifs — par Antoine Pury, conseiller en investissement indépendant enregistré LSFIN.
     </p>
     <div class="hero-cta">
-      <a href="#focus" class="btn-primary" data-i18n="hero_cta_primary">Nos domaines →</a>
-      <a href="#contact" class="btn-ghost" data-i18n="hero_cta_ghost">Prendre contact</a>
+      <a href="#blog" class="btn-primary" data-i18n="hero_cta_primary">Lire les articles →</a>
+      <a href="https://www.41advisory.ch" target="_blank" class="btn-ghost" data-i18n="hero_cta_ghost">41 Advisory</a>
     </div>
     <div class="hero-number">41</div>
   </section>
@@ -666,96 +167,18 @@
 
   <!-- ABOUT -->
   <section id="about">
-    <div class="section-label" data-i18n="about_label">La structure</div>
-    <h2 class="section-title" data-i18n="about_title">Une approche <em>indépendante</em> de l'investissement</h2>
+    <div class="section-label" data-i18n="about_label">L'auteur</div>
+    <h2 class="section-title" data-i18n="about_title">Un regard <em>indépendant</em> sur les marchés</h2>
     <div class="about-grid">
       <div class="about-text">
-        <p data-i18n="about_p1">41 Capital est le véhicule d'investissement du groupe 41. Indépendant de toute banque ou institution financière, nous construisons des positions dans des actifs sélectionnés avec une conviction forte et un horizon temporel long.</p>
-        <p data-i18n="about_p2">Notre approche est fondée sur la rigueur analytique, la discrétion, et une compréhension approfondie des marchés suisses et internationaux. Nous privilégions la qualité à la quantité, et la durabilité à la performance court terme.</p>
-        <p data-i18n="about_p3">Basés à Zug, au cœur de la Suisse des affaires, nous opérons dans un cadre réglementaire solide et bénéficions d'un réseau établi dans la finance, l'immobilier et l'entrepreneuriat.</p>
+        <p data-i18n="about_p1">41 Capital est l'espace où je publie mes analyses sur l'investissement privé, la structuration patrimoniale, l'immobilier et les actifs alternatifs. Pas de produits à vendre ici, pas de rétrocessions — juste des réflexions honnêtes sur des sujets que je pratique au quotidien.</p>
+        <p data-i18n="about_p2">Pour un accompagnement personnalisé sur votre situation patrimoniale, je vous reçois via <a href="https://www.41advisory.ch" target="_blank">41 Advisory</a>, mon cabinet de conseil en investissement indépendant enregistré LSFIN, basé à Zug.</p>
       </div>
-      <div class="about-stats">
-        <div class="stat-item">
-          <div class="stat-number">41<span>.</span></div>
-          <div class="stat-label" data-i18n="stat1_label">Groupe 41 — Advisory · Capital · Labs</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number">Zug<span>.</span></div>
-          <div class="stat-label" data-i18n="stat2_label">Siège · Suisse centrale</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number">∞<span>.</span></div>
-          <div class="stat-label" data-i18n="stat3_label">Horizon d'investissement long terme</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- FOCUS AREAS -->
-  <section id="focus" class="focus-bg">
-    <div class="section-label" data-i18n="focus_label">Domaines d'investissement</div>
-    <h2 class="section-title" data-i18n="focus_title">Où nous <em>déployons</em> le capital</h2>
-    <div class="focus-grid">
-      <div class="focus-card">
-        <span class="focus-icon">◈</span>
-        <h3 data-i18n="focus1_title">Capital-investissement</h3>
-        <p data-i18n="focus1_text">Prises de participation dans des sociétés non cotées à fort potentiel. PME suisses, startups technologiques, spin-offs industriels. Nous accompagnons les fondateurs sur le long terme.</p>
-      </div>
-      <div class="focus-card">
-        <span class="focus-icon">◈</span>
-        <h3 data-i18n="focus2_title">Immobilier</h3>
-        <p data-i18n="focus2_text">Acquisitions directes et indirectes dans l'immobilier résidentiel et commercial en Suisse et en Europe. Focus sur les actifs sous-valorisés à potentiel de revalorisation.</p>
-      </div>
-      <div class="focus-card">
-        <span class="focus-icon">◈</span>
-        <h3 data-i18n="focus3_title">Actifs alternatifs</h3>
-        <p data-i18n="focus3_text">Matières premières, actifs numériques institutionnels, infrastructure. Des marchés moins corrélés, pour une diversification réelle du portefeuille.</p>
-      </div>
-    </div>
-  </section>
-
-  <div class="divider"></div>
-
-  <!-- APPROACH -->
-  <section id="approach">
-    <div class="section-label" data-i18n="approach_label">Notre philosophie</div>
-    <h2 class="section-title" data-i18n="approach_title">Investir avec <em>conviction</em></h2>
-    <div class="approach-grid">
-      <div class="approach-steps">
-        <div class="approach-step">
-          <div class="step-num">01</div>
-          <div class="step-content">
-            <h4 data-i18n="step1_title">Identification</h4>
-            <p data-i18n="step1_text">Analyse fondamentale des opportunités. Nous ne suivons pas les tendances, nous cherchons la valeur là où elle n'est pas encore visible.</p>
-          </div>
-        </div>
-        <div class="approach-step">
-          <div class="step-num">02</div>
-          <div class="step-content">
-            <h4 data-i18n="step2_title">Due diligence</h4>
-            <p data-i18n="step2_text">Analyse approfondie des actifs, des équipes, des marchés. Rigueur suisse appliquée à chaque décision d'investissement.</p>
-          </div>
-        </div>
-        <div class="approach-step">
-          <div class="step-num">03</div>
-          <div class="step-content">
-            <h4 data-i18n="step3_title">Positionnement</h4>
-            <p data-i18n="step3_text">Entrées progressives, sizing discipliné. Nous construisons des positions avec patience et sans précipitation.</p>
-          </div>
-        </div>
-        <div class="approach-step">
-          <div class="step-num">04</div>
-          <div class="step-content">
-            <h4 data-i18n="step4_title">Horizon long</h4>
-            <p data-i18n="step4_text">Le temps est notre avantage compétitif. Nous ne gérons pas pour le trimestre, mais pour la décennie.</p>
-          </div>
-        </div>
-      </div>
-      <div class="approach-quote">
-        <blockquote data-i18n="quote_text">"Le risque vient du fait de ne pas savoir ce que l'on fait."</blockquote>
-        <cite>— Warren Buffett</cite>
+      <div class="about-author">
+        <div class="author-name">Antoine Pury</div>
+        <div class="author-title" data-i18n="author_title">Conseiller en investissement indépendant · LSFIN</div>
+        <p class="author-bio" data-i18n="author_bio">Enregistré auprès d'un organisme de surveillance reconnu FINMA. Sans rétrocessions, sans produits maison. Spécialisé dans le conseil patrimonial pour entrepreneurs et investisseurs indépendants en Suisse.</p>
+        <a href="https://www.41advisory.ch" target="_blank" class="author-link" data-i18n="author_link">Consulter 41 Advisory →</a>
       </div>
     </div>
   </section>
@@ -763,41 +186,36 @@
   <div class="divider"></div>
 
   <!-- BLOG -->
-  <section id="blog" class="focus-bg">
-    <div class="section-label" data-i18n="blog_label">Perspectives</div>
-    <h2 class="section-title" data-i18n="blog_title">Réflexions sur <em>l'investissement</em></h2>
+  <section id="blog" class="blog-bg">
+    <div class="section-label" data-i18n="blog_label">Articles</div>
+    <h2 class="section-title" data-i18n="blog_title">Analyses sur <em>l'investissement</em></h2>
     <div class="blog-grid">
       <a href="blog/holding-suisse-zug-avantages.html" class="blog-card">
-        <div class="blog-card-img"></div>
-        <div class="blog-card-cat" data-i18n="blog_cat_structure">Structure</div>
+        <div class="blog-card-cat" data-i18n="cat_structure">Structure</div>
         <h3 data-i18n="blog1_title">Pourquoi créer une holding à Zug en 2025</h3>
         <p data-i18n="blog1_excerpt">Fiscalité, flexibilité, accès aux marchés — ce que Zug offre réellement aux entrepreneurs et investisseurs indépendants.</p>
         <div class="blog-card-meta">Mai 2026 · 8 min</div>
       </a>
       <a href="blog/private-equity-suisse-guide.html" class="blog-card">
-        <div class="blog-card-img"></div>
-        <div class="blog-card-cat" data-i18n="blog_cat_pe">Capital-investissement</div>
+        <div class="blog-card-cat" data-i18n="cat_pe">Capital-investissement</div>
         <h3 data-i18n="blog2_title">Capital-investissement en Suisse : guide pour débuter</h3>
         <p data-i18n="blog2_excerpt">Comment accéder au private equity en tant qu'investisseur indépendant. Structures, tickets d'entrée, risques et opportunités.</p>
         <div class="blog-card-meta">Mai 2026 · 10 min</div>
       </a>
       <a href="blog/immobilier-suisse-investir-2025.html" class="blog-card">
-        <div class="blog-card-img"></div>
-        <div class="blog-card-cat" data-i18n="blog_cat_re">Immobilier</div>
+        <div class="blog-card-cat" data-i18n="cat_re">Immobilier</div>
         <h3 data-i18n="blog3_title">Investir dans l'immobilier suisse en 2025 : ce qui a changé</h3>
         <p data-i18n="blog3_excerpt">Taux, réglementation, nouvelles opportunités. Le marché immobilier suisse a évolué — voici comment s'y repositionner.</p>
         <div class="blog-card-meta">Avril 2026 · 7 min</div>
       </a>
       <a href="blog/actifs-alternatifs-portefeuille.html" class="blog-card">
-        <div class="blog-card-img"></div>
-        <div class="blog-card-cat" data-i18n="blog_cat_alt">Actifs alternatifs</div>
+        <div class="blog-card-cat" data-i18n="cat_alt">Actifs alternatifs</div>
         <h3 data-i18n="blog4_title">Actifs alternatifs : diversifier vraiment son portefeuille</h3>
-        <p data-i18n="blog4_excerpt">Matières premières, infrastructures, actifs réels. Pourquoi les investisseurs institutionnels y allouent 20–30% et ce que les particuliers peuvent en retenir.</p>
+        <p data-i18n="blog4_excerpt">Matières premières, infrastructures, actifs réels. Pourquoi les institutionnels y allouent 20–30% et ce que les particuliers peuvent en retenir.</p>
         <div class="blog-card-meta">Avril 2026 · 9 min</div>
       </a>
       <a href="blog/family-office-independant-suisse.html" class="blog-card">
-        <div class="blog-card-img"></div>
-        <div class="blog-card-cat" data-i18n="blog_cat_fo">Family Office</div>
+        <div class="blog-card-cat" data-i18n="cat_fo">Family Office</div>
         <h3 data-i18n="blog5_title">Family office indépendant : l'alternative aux grandes banques</h3>
         <p data-i18n="blog5_excerpt">Quand et pourquoi structurer un family office. Coûts, avantages, différences avec la gestion de fortune bancaire traditionnelle.</p>
         <div class="blog-card-meta">Mars 2026 · 11 min</div>
@@ -805,161 +223,102 @@
     </div>
   </section>
 
-  <div class="divider"></div>
-
-  <!-- CONTACT -->
-  <section id="contact" class="contact-bg">
-    <div class="section-label" data-i18n="contact_label">Contact</div>
-    <h2 class="section-title" data-i18n="contact_title">Engager <em>une conversation</em></h2>
-    <div class="contact-inner">
-      <div class="contact-text">
-        <p data-i18n="contact_p1">Nous sommes ouverts à des discussions avec des entrepreneurs, co-investisseurs et partenaires partageant une vision long terme. Toute conversation reste confidentielle.</p>
-        <a href="mailto:contact@41capital.ch" class="btn-primary" data-i18n="contact_cta">Écrire →</a>
-      </div>
-      <div class="contact-detail">
-        <div class="contact-item">
-          <span class="contact-item-label" data-i18n="contact_email_label">Email</span>
-          <span class="contact-item-value"><a href="mailto:contact@41capital.ch">contact@41capital.ch</a></span>
-        </div>
-        <div class="contact-item">
-          <span class="contact-item-label" data-i18n="contact_location_label">Siège</span>
-          <span class="contact-item-value" data-i18n="contact_location_value">Zug, Suisse</span>
-        </div>
-        <div class="contact-item">
-          <span class="contact-item-label" data-i18n="contact_group_label">Groupe</span>
-          <span class="contact-item-value"><a href="https://www.41advisory.ch" target="_blank">41 Advisory</a> · <a href="https://www.41labs.ch" target="_blank">41 Labs</a></span>
-        </div>
-      </div>
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <div class="cta-band-text">
+      <div class="cta-band-label" data-i18n="cta_label">Conseil personnalisé</div>
+      <div class="cta-band-title" data-i18n="cta_title">Vous cherchez un conseil<br><em>indépendant sur votre patrimoine ?</em></div>
+      <p class="cta-band-sub" data-i18n="cta_sub">41 Advisory est mon cabinet de conseil en investissement enregistré LSFIN. Sans rétrocessions, sans produits maison. Pour entrepreneurs et investisseurs indépendants en Suisse.</p>
     </div>
-    <div class="contact-disclaimer" data-i18n="disclaimer">
-      41 Capital est une structure d'investissement privée. Ce site est fourni à titre informatif uniquement et ne constitue pas une offre ou sollicitation d'investissement. Les informations présentées ne constituent pas un conseil financier au sens de la LSFIN. Toute prise de contact ne crée aucune obligation contractuelle.
+    <div class="cta-band-action">
+      <a href="https://www.41advisory.ch" target="_blank" class="btn-gold" data-i18n="cta_btn">Visiter 41 Advisory →</a>
+      <span class="cta-band-note" data-i18n="cta_note">Enregistré LSFIN · Zug, Suisse</span>
     </div>
-  </section>
+  </div>
 
   <!-- FOOTER -->
   <footer>
     <a href="/" class="footer-logo">41 <span>Capital</span></a>
-    <ul class="footer-links">
-      <li><a href="#about" data-i18n="nav_about">À propos</a></li>
-      <li><a href="#focus" data-i18n="nav_focus">Domaines</a></li>
-      <li><a href="#blog" data-i18n="nav_blog">Perspectives</a></li>
-      <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
-    </ul>
-    <span class="footer-copy">© 2026 · 41 Capital · Zug, Suisse</span>
+    <span class="footer-copy">© 2026 · Zug, Suisse</span>
+    <span class="footer-disclaimer" data-i18n="disclaimer">Ce site est un espace éditorial. Son contenu est fourni à titre informatif uniquement et ne constitue pas un conseil en investissement au sens de la LSFIN. Pour un conseil personnalisé : <a href="https://www.41advisory.ch" target="_blank" style="color:rgba(255,255,255,0.35);text-decoration:none;">41advisory.ch</a></span>
   </footer>
 
   <script>
   const i18n = {
     fr: {
-      nav_about: "À propos", nav_focus: "Domaines", nav_blog: "Perspectives", nav_contact: "Contact",
-      hero_eyebrow: "Investissement · Zug, Suisse",
-      hero_h1: "Capital patient.<br><em>Vision longue.</em>",
-      hero_sub: "41 Capital est une structure d'investissement indépendante. Nous nous positionnons sur des actifs à potentiel à long terme — entreprises privées, immobilier, marchés alternatifs.",
-      hero_cta_primary: "Nos domaines →", hero_cta_ghost: "Prendre contact",
-      about_label: "La structure",
-      about_title: "Une approche <em>indépendante</em> de l'investissement",
-      about_p1: "41 Capital est le véhicule d'investissement du groupe 41. Indépendant de toute banque ou institution financière, nous construisons des positions dans des actifs sélectionnés avec une conviction forte et un horizon temporel long.",
-      about_p2: "Notre approche est fondée sur la rigueur analytique, la discrétion, et une compréhension approfondie des marchés suisses et internationaux. Nous privilégions la qualité à la quantité, et la durabilité à la performance court terme.",
-      about_p3: "Basés à Zug, au cœur de la Suisse des affaires, nous opérons dans un cadre réglementaire solide et bénéficions d'un réseau établi dans la finance, l'immobilier et l'entrepreneuriat.",
-      stat1_label: "Groupe 41 — Advisory · Capital · Labs",
-      stat2_label: "Siège · Suisse centrale",
-      stat3_label: "Horizon d'investissement long terme",
-      focus_label: "Domaines d'investissement",
-      focus_title: "Où nous <em>déployons</em> le capital",
-      focus1_title: "Capital-investissement", focus1_text: "Prises de participation dans des sociétés non cotées à fort potentiel. PME suisses, startups technologiques, spin-offs industriels. Nous accompagnons les fondateurs sur le long terme.",
-      focus2_title: "Immobilier", focus2_text: "Acquisitions directes et indirectes dans l'immobilier résidentiel et commercial en Suisse et en Europe. Focus sur les actifs sous-valorisés à potentiel de revalorisation.",
-      focus3_title: "Actifs alternatifs", focus3_text: "Matières premières, actifs numériques institutionnels, infrastructure. Des marchés moins corrélés, pour une diversification réelle du portefeuille.",
-      approach_label: "Notre philosophie", approach_title: "Investir avec <em>conviction</em>",
-      step1_title: "Identification", step1_text: "Analyse fondamentale des opportunités. Nous ne suivons pas les tendances, nous cherchons la valeur là où elle n'est pas encore visible.",
-      step2_title: "Due diligence", step2_text: "Analyse approfondie des actifs, des équipes, des marchés. Rigueur suisse appliquée à chaque décision d'investissement.",
-      step3_title: "Positionnement", step3_text: "Entrées progressives, sizing discipliné. Nous construisons des positions avec patience et sans précipitation.",
-      step4_title: "Horizon long", step4_text: "Le temps est notre avantage compétitif. Nous ne gérons pas pour le trimestre, mais pour la décennie.",
-      quote_text: "\"Le risque vient du fait de ne pas savoir ce que l'on fait.\"",
-      blog_label: "Perspectives", blog_title: "Réflexions sur <em>l'investissement</em>",
-      blog_cat_structure: "Structure", blog_cat_pe: "Capital-investissement", blog_cat_re: "Immobilier", blog_cat_alt: "Actifs alternatifs", blog_cat_fo: "Family Office",
+      nav_about: "À propos", nav_blog: "Articles", nav_advisory: "41 Advisory →",
+      hero_eyebrow: "Réflexions · Zug, Suisse",
+      hero_h1: "Penser l'investissement<br><em>autrement.</em>",
+      hero_sub: "41 Capital est un espace de réflexion sur l'investissement privé, le patrimoine et les marchés alternatifs — par Antoine Pury, conseiller en investissement indépendant enregistré LSFIN.",
+      hero_cta_primary: "Lire les articles →", hero_cta_ghost: "41 Advisory",
+      about_label: "L'auteur", about_title: "Un regard <em>indépendant</em> sur les marchés",
+      about_p1: "41 Capital est l'espace où je publie mes analyses sur l'investissement privé, la structuration patrimoniale, l'immobilier et les actifs alternatifs. Pas de produits à vendre ici, pas de rétrocessions — juste des réflexions honnêtes sur des sujets que je pratique au quotidien.",
+      about_p2: "Pour un accompagnement personnalisé sur votre situation patrimoniale, je vous reçois via <a href=\"https://www.41advisory.ch\" target=\"_blank\">41 Advisory</a>, mon cabinet de conseil en investissement indépendant enregistré LSFIN, basé à Zug.",
+      author_title: "Conseiller en investissement indépendant · LSFIN",
+      author_bio: "Enregistré auprès d'un organisme de surveillance reconnu FINMA. Sans rétrocessions, sans produits maison. Spécialisé dans le conseil patrimonial pour entrepreneurs et investisseurs indépendants en Suisse.",
+      author_link: "Consulter 41 Advisory →",
+      blog_label: "Articles", blog_title: "Analyses sur <em>l'investissement</em>",
+      cat_structure: "Structure", cat_pe: "Capital-investissement", cat_re: "Immobilier", cat_alt: "Actifs alternatifs", cat_fo: "Family Office",
       blog1_title: "Pourquoi créer une holding à Zug en 2025", blog1_excerpt: "Fiscalité, flexibilité, accès aux marchés — ce que Zug offre réellement aux entrepreneurs et investisseurs indépendants.",
       blog2_title: "Capital-investissement en Suisse : guide pour débuter", blog2_excerpt: "Comment accéder au private equity en tant qu'investisseur indépendant. Structures, tickets d'entrée, risques et opportunités.",
       blog3_title: "Investir dans l'immobilier suisse en 2025 : ce qui a changé", blog3_excerpt: "Taux, réglementation, nouvelles opportunités. Le marché immobilier suisse a évolué — voici comment s'y repositionner.",
-      blog4_title: "Actifs alternatifs : diversifier vraiment son portefeuille", blog4_excerpt: "Matières premières, infrastructures, actifs réels. Pourquoi les investisseurs institutionnels y allouent 20–30% et ce que les particuliers peuvent en retenir.",
+      blog4_title: "Actifs alternatifs : diversifier vraiment son portefeuille", blog4_excerpt: "Matières premières, infrastructures, actifs réels. Pourquoi les institutionnels y allouent 20–30% et ce que les particuliers peuvent en retenir.",
       blog5_title: "Family office indépendant : l'alternative aux grandes banques", blog5_excerpt: "Quand et pourquoi structurer un family office. Coûts, avantages, différences avec la gestion de fortune bancaire traditionnelle.",
-      contact_label: "Contact", contact_title: "Engager <em>une conversation</em>",
-      contact_p1: "Nous sommes ouverts à des discussions avec des entrepreneurs, co-investisseurs et partenaires partageant une vision long terme. Toute conversation reste confidentielle.",
-      contact_cta: "Écrire →", contact_email_label: "Email", contact_location_label: "Siège", contact_location_value: "Zug, Suisse", contact_group_label: "Groupe",
-      disclaimer: "41 Capital est une structure d'investissement privée. Ce site est fourni à titre informatif uniquement et ne constitue pas une offre ou sollicitation d'investissement. Les informations présentées ne constituent pas un conseil financier au sens de la LSFIN. Toute prise de contact ne crée aucune obligation contractuelle."
+      cta_label: "Conseil personnalisé",
+      cta_title: "Vous cherchez un conseil<br><em>indépendant sur votre patrimoine ?</em>",
+      cta_sub: "41 Advisory est mon cabinet de conseil en investissement enregistré LSFIN. Sans rétrocessions, sans produits maison. Pour entrepreneurs et investisseurs indépendants en Suisse.",
+      cta_btn: "Visiter 41 Advisory →", cta_note: "Enregistré LSFIN · Zug, Suisse",
+      disclaimer: "Ce site est un espace éditorial. Son contenu est fourni à titre informatif uniquement et ne constitue pas un conseil en investissement au sens de la LSFIN. Pour un conseil personnalisé : <a href=\"https://www.41advisory.ch\" target=\"_blank\" style=\"color:rgba(255,255,255,0.35);text-decoration:none;\">41advisory.ch</a>"
     },
     en: {
-      nav_about: "About", nav_focus: "Focus", nav_blog: "Insights", nav_contact: "Contact",
-      hero_eyebrow: "Investment · Zug, Switzerland",
-      hero_h1: "Patient capital.<br><em>Long vision.</em>",
-      hero_sub: "41 Capital is an independent investment structure. We build positions in long-term assets — private companies, real estate, alternative markets.",
-      hero_cta_primary: "Our focus →", hero_cta_ghost: "Get in touch",
-      about_label: "The structure",
-      about_title: "An <em>independent</em> approach to investing",
-      about_p1: "41 Capital is the investment vehicle of the 41 Group. Independent of any bank or financial institution, we build positions in selected assets with strong conviction and a long time horizon.",
-      about_p2: "Our approach is grounded in analytical rigour, discretion, and a deep understanding of Swiss and international markets. We favour quality over quantity, and sustainability over short-term performance.",
-      about_p3: "Based in Zug, at the heart of Swiss business, we operate within a solid regulatory framework and benefit from an established network across finance, real estate, and entrepreneurship.",
-      stat1_label: "41 Group — Advisory · Capital · Labs",
-      stat2_label: "HQ · Central Switzerland",
-      stat3_label: "Long-term investment horizon",
-      focus_label: "Investment focus",
-      focus_title: "Where we <em>deploy</em> capital",
-      focus1_title: "Private equity", focus1_text: "Stakes in high-potential unlisted companies. Swiss SMEs, tech startups, industrial spin-offs. We support founders over the long term.",
-      focus2_title: "Real estate", focus2_text: "Direct and indirect acquisitions in residential and commercial real estate in Switzerland and Europe. Focus on undervalued assets with revaluation potential.",
-      focus3_title: "Alternative assets", focus3_text: "Commodities, institutional digital assets, infrastructure. Less correlated markets for genuine portfolio diversification.",
-      approach_label: "Our philosophy", approach_title: "Investing with <em>conviction</em>",
-      step1_title: "Identification", step1_text: "Fundamental analysis of opportunities. We don't follow trends — we look for value where it isn't yet visible.",
-      step2_title: "Due diligence", step2_text: "Deep analysis of assets, teams, and markets. Swiss rigour applied to every investment decision.",
-      step3_title: "Positioning", step3_text: "Progressive entries, disciplined sizing. We build positions with patience and without haste.",
-      step4_title: "Long horizon", step4_text: "Time is our competitive advantage. We don't manage for the quarter, but for the decade.",
-      quote_text: "\"Risk comes from not knowing what you are doing.\"",
-      blog_label: "Insights", blog_title: "Thinking about <em>investing</em>",
-      blog_cat_structure: "Structure", blog_cat_pe: "Private equity", blog_cat_re: "Real estate", blog_cat_alt: "Alternative assets", blog_cat_fo: "Family Office",
+      nav_about: "About", nav_blog: "Articles", nav_advisory: "41 Advisory →",
+      hero_eyebrow: "Perspectives · Zug, Switzerland",
+      hero_h1: "Thinking about investing<br><em>differently.</em>",
+      hero_sub: "41 Capital is a space for independent thinking on private investment, wealth structuring, and alternative markets — by Antoine Pury, FINMA-registered independent investment adviser.",
+      hero_cta_primary: "Read the articles →", hero_cta_ghost: "41 Advisory",
+      about_label: "The author", about_title: "An <em>independent</em> perspective on markets",
+      about_p1: "41 Capital is where I publish my thinking on private investment, wealth structuring, real estate, and alternative assets. No products to sell here, no retrocessions — just honest analysis on topics I work with every day.",
+      about_p2: "For personalised advice on your financial situation, I see clients through <a href=\"https://www.41advisory.ch\" target=\"_blank\">41 Advisory</a>, my FINMA-registered independent investment advisory firm, based in Zug.",
+      author_title: "Independent Investment Adviser · FINMA registered",
+      author_bio: "Registered with a FINMA-recognised supervisory organisation. No retrocessions, no proprietary products. Specialised in wealth advisory for entrepreneurs and independent investors in Switzerland.",
+      author_link: "Visit 41 Advisory →",
+      blog_label: "Articles", blog_title: "Analysis on <em>investing</em>",
+      cat_structure: "Structure", cat_pe: "Private equity", cat_re: "Real estate", cat_alt: "Alternative assets", cat_fo: "Family Office",
       blog1_title: "Why set up a holding company in Zug in 2025", blog1_excerpt: "Tax efficiency, flexibility, market access — what Zug really offers entrepreneurs and independent investors.",
       blog2_title: "Private equity in Switzerland: a beginner's guide", blog2_excerpt: "How to access private equity as an independent investor. Structures, entry tickets, risks and opportunities.",
       blog3_title: "Investing in Swiss real estate in 2025: what has changed", blog3_excerpt: "Rates, regulation, new opportunities. The Swiss property market has evolved — here's how to reposition.",
-      blog4_title: "Alternative assets: truly diversifying your portfolio", blog4_excerpt: "Commodities, infrastructure, real assets. Why institutional investors allocate 20–30% and what individuals can learn from it.",
-      blog5_title: "Independent family office: the alternative to big banks", blog5_excerpt: "When and why to structure a family office. Costs, benefits, and differences from traditional private banking.",
-      contact_label: "Contact", contact_title: "Start <em>a conversation</em>",
-      contact_p1: "We are open to discussions with entrepreneurs, co-investors, and partners who share a long-term vision. All conversations remain confidential.",
-      contact_cta: "Write to us →", contact_email_label: "Email", contact_location_label: "Headquarters", contact_location_value: "Zug, Switzerland", contact_group_label: "Group",
-      disclaimer: "41 Capital is a private investment structure. This site is provided for informational purposes only and does not constitute an offer or solicitation to invest. The information presented does not constitute financial advice. Any contact creates no contractual obligation."
+      blog4_title: "Alternative assets: truly diversifying your portfolio", blog4_excerpt: "Commodities, infrastructure, real assets. Why institutional investors allocate 20–30% and what individuals can learn.",
+      blog5_title: "Independent family office: the alternative to big banks", blog5_excerpt: "When and why to structure a family office. Costs, benefits, differences from traditional private banking.",
+      cta_label: "Personal advice",
+      cta_title: "Looking for <em>independent advice on your wealth?</em>",
+      cta_sub: "41 Advisory is my FINMA-registered investment advisory firm. No retrocessions, no proprietary products. For entrepreneurs and independent investors in Switzerland.",
+      cta_btn: "Visit 41 Advisory →", cta_note: "FINMA registered · Zug, Switzerland",
+      disclaimer: "This site is an editorial space. Content is provided for informational purposes only and does not constitute investment advice. For personal advice: <a href=\"https://www.41advisory.ch\" target=\"_blank\" style=\"color:rgba(255,255,255,0.35);text-decoration:none;\">41advisory.ch</a>"
     },
     de: {
-      nav_about: "Über uns", nav_focus: "Fokus", nav_blog: "Einblicke", nav_contact: "Kontakt",
-      hero_eyebrow: "Investitionen · Zug, Schweiz",
-      hero_h1: "Geduldiges Kapital.<br><em>Langfristige Vision.</em>",
-      hero_sub: "41 Capital ist eine unabhängige Investitionsstruktur. Wir bauen Positionen in langfristigen Vermögenswerten auf — Privatunternehmen, Immobilien, alternative Märkte.",
-      hero_cta_primary: "Unsere Bereiche →", hero_cta_ghost: "Kontakt aufnehmen",
-      about_label: "Die Struktur",
-      about_title: "Ein <em>unabhängiger</em> Investitionsansatz",
-      about_p1: "41 Capital ist das Investitionsvehikel der 41-Gruppe. Unabhängig von jeder Bank oder Finanzinstitution bauen wir mit starker Überzeugung und langem Zeithorizont Positionen in ausgewählten Vermögenswerten auf.",
-      about_p2: "Unser Ansatz basiert auf analytischer Strenge, Diskretion und einem tiefen Verständnis der Schweizer und internationalen Märkte. Wir bevorzugen Qualität vor Quantität und Nachhaltigkeit vor kurzfristiger Performance.",
-      about_p3: "Mit Sitz in Zug, im Herzen der Schweizer Geschäftswelt, agieren wir in einem soliden regulatorischen Rahmen und profitieren von einem etablierten Netzwerk in Finanzen, Immobilien und Unternehmertum.",
-      stat1_label: "41 Gruppe — Advisory · Capital · Labs",
-      stat2_label: "Sitz · Zentralschweiz",
-      stat3_label: "Langfristiger Investitionshorizont",
-      focus_label: "Investitionsbereiche",
-      focus_title: "Wo wir Kapital <em>einsetzen</em>",
-      focus1_title: "Private Equity", focus1_text: "Beteiligungen an nicht börsennotierten Unternehmen mit hohem Potenzial. Schweizer KMU, Tech-Startups, industrielle Spin-offs. Wir begleiten Gründer langfristig.",
-      focus2_title: "Immobilien", focus2_text: "Direkte und indirekte Akquisitionen in Wohn- und Gewerbeimmobilien in der Schweiz und Europa. Fokus auf unterbewertete Vermögenswerte mit Aufwertungspotenzial.",
-      focus3_title: "Alternative Anlagen", focus3_text: "Rohstoffe, institutionelle digitale Vermögenswerte, Infrastruktur. Weniger korrelierte Märkte für eine echte Portfolio-Diversifikation.",
-      approach_label: "Unsere Philosophie", approach_title: "Mit <em>Überzeugung</em> investieren",
-      step1_title: "Identifikation", step1_text: "Fundamentalanalyse von Chancen. Wir folgen keinen Trends — wir suchen Wert dort, wo er noch nicht sichtbar ist.",
-      step2_title: "Due Diligence", step2_text: "Tiefgehende Analyse von Vermögenswerten, Teams und Märkten. Schweizer Strenge bei jeder Investitionsentscheidung.",
-      step3_title: "Positionierung", step3_text: "Progressive Einstiege, diszipliniertes Sizing. Wir bauen Positionen mit Geduld und ohne Hast auf.",
-      step4_title: "Langer Horizont", step4_text: "Zeit ist unser Wettbewerbsvorteil. Wir managen nicht für das Quartal, sondern für die Dekade.",
-      quote_text: "\"Risiko entsteht, wenn man nicht weiss, was man tut.\"",
-      blog_label: "Einblicke", blog_title: "Gedanken zum <em>Investieren</em>",
-      blog_cat_structure: "Struktur", blog_cat_pe: "Private Equity", blog_cat_re: "Immobilien", blog_cat_alt: "Alternative Anlagen", blog_cat_fo: "Family Office",
+      nav_about: "Über mich", nav_blog: "Artikel", nav_advisory: "41 Advisory →",
+      hero_eyebrow: "Perspektiven · Zug, Schweiz",
+      hero_h1: "Investieren<br><em>anders denken.</em>",
+      hero_sub: "41 Capital ist ein Raum für unabhängige Überlegungen zu Privatinvestitionen, Vermögensstrukturierung und alternativen Märkten — von Antoine Pury, FINMA-registriertem unabhängigen Anlageberater.",
+      hero_cta_primary: "Artikel lesen →", hero_cta_ghost: "41 Advisory",
+      about_label: "Der Autor", about_title: "Ein <em>unabhängiger</em> Blick auf die Märkte",
+      about_p1: "41 Capital ist der Ort, wo ich meine Analysen zu Privatinvestitionen, Vermögensstrukturierung, Immobilien und alternativen Anlagen veröffentliche. Keine Produkte zu verkaufen, keine Retrozessionen — nur ehrliche Analysen zu Themen, die ich täglich bearbeite.",
+      about_p2: "Für persönliche Beratung zu Ihrer Vermögenssituation empfange ich Klienten über <a href=\"https://www.41advisory.ch\" target=\"_blank\">41 Advisory</a>, meine FINMA-registrierte unabhängige Anlageberatung in Zug.",
+      author_title: "Unabhängiger Anlageberater · FINMA registriert",
+      author_bio: "Registriert bei einer FINMA-anerkannten Aufsichtsorganisation. Ohne Retrozessionen, ohne Eigenprodukte. Spezialisiert auf Vermögensberatung für Unternehmer und unabhängige Investoren in der Schweiz.",
+      author_link: "41 Advisory besuchen →",
+      blog_label: "Artikel", blog_title: "Analysen zum <em>Investieren</em>",
+      cat_structure: "Struktur", cat_pe: "Private Equity", cat_re: "Immobilien", cat_alt: "Alternative Anlagen", cat_fo: "Family Office",
       blog1_title: "Warum 2025 eine Holding in Zug gründen", blog1_excerpt: "Steuervorteile, Flexibilität, Marktzugang — was Zug Unternehmern und unabhängigen Investoren wirklich bietet.",
-      blog2_title: "Private Equity in der Schweiz: ein Einstiegsleitfaden", blog2_excerpt: "Wie man als unabhängiger Investor auf Private Equity zugreift. Strukturen, Einstiegstickets, Risiken und Chancen.",
+      blog2_title: "Private Equity in der Schweiz: ein Einstiegsleitfaden", blog2_excerpt: "Wie man als unabhängiger Investor auf Private Equity zugreift. Strukturen, Tickets, Risiken und Chancen.",
       blog3_title: "In Schweizer Immobilien investieren 2025: Was sich geändert hat", blog3_excerpt: "Zinsen, Regulierung, neue Chancen. Der Schweizer Immobilienmarkt hat sich verändert — so repositioniert man sich.",
-      blog4_title: "Alternative Anlagen: das Portfolio wirklich diversifizieren", blog4_excerpt: "Rohstoffe, Infrastruktur, Sachwerte. Warum institutionelle Investoren 20–30% allozieren und was Privatanleger daraus lernen können.",
-      blog5_title: "Unabhängiges Family Office: die Alternative zu Grossbanken", blog5_excerpt: "Wann und warum ein Family Office strukturieren. Kosten, Vorteile und Unterschiede zum traditionellen Private Banking.",
-      contact_label: "Kontakt", contact_title: "Ein <em>Gespräch</em> beginnen",
-      contact_p1: "Wir sind offen für Gespräche mit Unternehmern, Co-Investoren und Partnern, die eine langfristige Vision teilen. Alle Gespräche bleiben vertraulich.",
-      contact_cta: "Schreiben →", contact_email_label: "E-Mail", contact_location_label: "Sitz", contact_location_value: "Zug, Schweiz", contact_group_label: "Gruppe",
-      disclaimer: "41 Capital ist eine private Investitionsstruktur. Diese Website dient nur zu Informationszwecken und stellt kein Angebot oder keine Aufforderung zur Investition dar. Die dargestellten Informationen stellen keine Finanzberatung dar. Jede Kontaktaufnahme begründet keine vertragliche Verpflichtung."
+      blog4_title: "Alternative Anlagen: das Portfolio wirklich diversifizieren", blog4_excerpt: "Rohstoffe, Infrastruktur, Sachwerte. Warum institutionelle Investoren 20–30% allozieren und was Privatanleger lernen können.",
+      blog5_title: "Unabhängiges Family Office: die Alternative zu Grossbanken", blog5_excerpt: "Wann und warum ein Family Office strukturieren. Kosten, Vorteile, Unterschiede zum traditionellen Private Banking.",
+      cta_label: "Persönliche Beratung",
+      cta_title: "Suchen Sie <em>unabhängige Beratung für Ihr Vermögen?</em>",
+      cta_sub: "41 Advisory ist meine FINMA-registrierte Anlageberatung. Ohne Retrozessionen, ohne Eigenprodukte. Für Unternehmer und unabhängige Investoren in der Schweiz.",
+      cta_btn: "41 Advisory besuchen →", cta_note: "FINMA registriert · Zug, Schweiz",
+      disclaimer: "Diese Website ist ein redaktioneller Raum. Inhalte dienen nur zur Information und stellen keine Anlageberatung dar. Für persönliche Beratung: <a href=\"https://www.41advisory.ch\" target=\"_blank\" style=\"color:rgba(255,255,255,0.35);text-decoration:none;\">41advisory.ch</a>"
     }
   };
 
@@ -967,44 +326,29 @@
 
   function detectLang() {
     const url = new URLSearchParams(window.location.search);
-    if (url.get('lang')) return url.get('lang');
-    const nav = navigator.language || navigator.userLanguage || 'fr';
-    const code = nav.toLowerCase().slice(0,2);
-    if (code === 'de') return 'de';
-    if (code === 'en') return 'en';
+    if (url.get('lang') && i18n[url.get('lang')]) return url.get('lang');
+    const nav = (navigator.language || navigator.userLanguage || 'fr').toLowerCase().slice(0, 2);
+    if (nav === 'de') return 'de';
+    if (nav === 'en') return 'en';
     return 'fr';
   }
 
   function setLang(lang) {
     if (!i18n[lang]) return;
     currentLang = lang;
-    document.documentElement.lang = lang === 'fr' ? 'fr' : lang === 'de' ? 'de' : 'en';
-
+    document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.dataset.i18n;
-      if (i18n[lang][key] !== undefined) {
-        el.innerHTML = i18n[lang][key];
-      }
+      if (i18n[lang][key] !== undefined) el.innerHTML = i18n[lang][key];
     });
-
     document.querySelectorAll('.lang-btn').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.lang === lang);
     });
-
-    // Update meta
-    const titles = { fr: '41 Capital — Investissement alternatif · Suisse', en: '41 Capital — Alternative Investment · Switzerland', de: '41 Capital — Alternative Investitionen · Schweiz' };
-    const descs = {
-      fr: '41 Capital est une structure d\'investissement indépendante basée en Suisse, orientée vers le capital-investissement, l\'immobilier et les actifs alternatifs.',
-      en: '41 Capital is an independent investment structure based in Switzerland, focused on private equity, real estate and alternative assets.',
-      de: '41 Capital ist eine unabhängige Investitionsstruktur mit Sitz in der Schweiz, ausgerichtet auf Private Equity, Immobilien und alternative Anlagen.'
-    };
+    const titles = { fr: '41 Capital — Réflexions sur l\'investissement privé · Suisse', en: '41 Capital — Independent investment thinking · Switzerland', de: '41 Capital — Unabhängige Investmentperspektiven · Schweiz' };
     document.title = titles[lang];
-    document.querySelector('meta[name="description"]').setAttribute('content', descs[lang]);
   }
 
-  // Init
-  const lang = detectLang();
-  setLang(lang);
+  setLang(detectLang());
   </script>
 </body>
 </html>
